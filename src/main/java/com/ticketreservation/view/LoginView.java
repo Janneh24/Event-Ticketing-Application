@@ -11,7 +11,6 @@ import javax.swing.JPasswordField;
 import javax.swing.JTextField;
 import java.awt.BorderLayout;
 import java.awt.Color;
-import java.awt.FlowLayout;
 import java.awt.GridLayout;
 
 public class LoginView extends JFrame {
@@ -34,7 +33,9 @@ public class LoginView extends JFrame {
 
     private void initUI() {
         setTitle("Event Ticket System - Login");
-        setSize(400, 220);
+        setSize(360, 180);
+        setResizable(false);
+        setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLayout(new BorderLayout());
 

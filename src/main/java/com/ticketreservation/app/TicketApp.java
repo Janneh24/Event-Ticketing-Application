@@ -75,13 +75,6 @@ public class TicketApp {
     public static void showLogin(UserController userController, EventController eventController, TicketController ticketController) {
         LoginView loginView = new LoginView(userController);
         loginView.setTitle("Event Ticketing System - Login");
-
-        javax.swing.JPanel hintPanel = new javax.swing.JPanel(new java.awt.GridLayout(2, 1, 2, 2));
-        hintPanel.setBorder(javax.swing.BorderFactory.createEmptyBorder(8, 12, 4, 12));
-        hintPanel.add(new javax.swing.JLabel("👑 Admin Login: username 'organizer', password 'organizer'"));
-        hintPanel.add(new javax.swing.JLabel("👤 Customer Login: username 'customer', password 'customer'"));
-        loginView.add(hintPanel, java.awt.BorderLayout.NORTH);
-        loginView.pack();
         loginView.setLocationRelativeTo(null);
         loginView.setVisible(true);
 
